@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Syed Farhaan | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <button id="theme-toggle">Dark Mode</button>
+
+  <header>
+    <h1>Syed Farhaan</h1>
+    <p>Full Stack Developer | AI & ML Enthusiast</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+   
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hello! I am Syed Farhaan, a passionate full-stack developer exploring AI, ML, and automation. I love building innovative digital solutions and smart assistants.</p>
+    </section>
+
+   
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Python</li>
+        <li>HTML, CSS, JavaScript</li>
+        <li>React & Node.js</li>
+        <li>Machine Learning</li>
+        <li>AI Integration</li>
+      </ul>
+    </section>
+
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project-container">
+        <div class="project-card">
+          <h3>Jarvis Voice Assistant</h3>
+          <p>Developed a multifunctional AI assistant with over 20 voice-controlled functions using Python and NLP.</p>
+        </div>
+        <div class="project-card">
+          <h3>3D Object Binary Regression</h3>
+          <p>Implemented deep learning with VGG16 & ResNet18 for 3D object classification and binary regression tasks.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form id="contactForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" placeholder="Type your message" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="formMsg"></p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
